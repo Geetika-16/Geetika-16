@@ -2,7 +2,6 @@
   <img src="banner.png" width="100%">
 </p>
 
-# Hi 👋, I'm Geetika
 <h1 align="center">Hi 👋, I'm Geetika</h1>
 <h3 align="center">Data Science Enthusiast | AI & ML Learner | Python Developer</h3>
 
